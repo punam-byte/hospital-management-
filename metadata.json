@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Health",
+  "description": "Digital hospital management system for patient registration, doctor dashboards, online appointment booking, medical records, billing, and administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
